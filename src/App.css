@@ -1,0 +1,23 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+}
+
+.hero {
+  background: url("https://images.unsplash.com/photo-1551218808-94e220e084d2") center/cover;
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
